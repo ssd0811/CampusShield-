@@ -23,20 +23,14 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     async function loadCurrentStudent() {
       try {
         const current = await authService.getCurrentStudent();
-        // If no student is in session, pre-populate default demo student so the reviewer can test immediately or switch
         if (current) {
           setStudent(current);
         } else {
-          // Initialize demo session
-          const demo = await authService.loginStudent({
-            email: 'alex.student@campus.edu',
-            password: 'Campus@2026',
-            rememberMe: true,
-          });
-          setStudent(demo);
+          setStudent(null);
         }
       } catch (err) {
         console.error('Failed to load active session:', err);
+        setStudent(null);
       } finally {
         setIsLoading(false);
       }

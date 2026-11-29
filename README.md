@@ -142,35 +142,46 @@ Member 4| Backend & Real-Time Module
 
 🛠️ Technology Stack
 
-Frontend
+Frontend:
+- React 19 + TypeScript + Vite
+- Tailwind CSS
+- Lucide Icons
+- Framer Motion
+- Recharts (Analytics & Safety Dashboards)
 
-- HTML
-- CSS
-- JavaScript / React
+Backend & Data Layer:
+- Unified Reactive Incident Store (live synchronization across Student, Security, and Admin)
+- Node.js & Express API backend (`server.js`)
+- Socket.IO & Real-Time event broadcasts
 
-Backend
+---
 
-- Node.js
-- Express.js
+🚀 Running the Unified Website
 
-Database
+1. Install dependencies:
+```bash
+npm install
+```
 
-- PostgreSQL / MongoDB
+2. Start the integrated dev server:
+```bash
+npm run dev
+```
 
-Authentication
+3. Open in browser: `http://localhost:5173/`
 
-- JWT
+### 🔑 Demo Role Accounts
 
-Real-Time Communication
+| Role | Portal URL | Demo Credentials |
+|------|------------|------------------|
+| **Public / Overview** | `/` | Open to all |
+| **Student** | `/dashboard` or `/login` | `alex.student@campus.edu` / `Campus@2026` |
+| **Security Officer** | `/security/dashboard` or `/security/login` | Badge `SEC-8821` / Pass `Security@2026` |
+| **Administrator** | `/admin` or `/admin/login` | `admin@campusshield.edu` / `admin123` |
 
-- WebSockets / Socket.IO
+> 💡 **Role Switcher Widget**: A floating interactive role toggle is present at the bottom-right of every screen, allowing instantaneous 1-click role switching and mock data resets for smooth evaluator demonstrations.
 
-Other Technologies
-
-- REST APIs
-- Geolocation API
-- File Upload
-- Git & GitHub
+---
 
 📌 Future Enhancements
 

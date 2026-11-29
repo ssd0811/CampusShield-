@@ -47,7 +47,7 @@ export const Navbar: React.FC = () => {
   const handleLogout = async () => {
     setDropdownOpen(false);
     await logout();
-    navigate('/login');
+    navigate('/login?role=student');
   };
 
   return (

@@ -7,9 +7,9 @@ export const INITIAL_SECURITY_OFFICERS: SecurityOfficer[] = [
     badgeNumber: 'CS-041',
     rank: 'Inspector / Quick Reaction Team Lead',
     phone: '+91 98765 41001',
-    email: 'vikram.singh@campusshield.edu',
+    email: 'vikram.singh@sdmcet.ac.in',
     status: 'Responding',
-    assignedZone: 'Zone 1 - Ramanujan Science Complex',
+    assignedZone: 'Zone 1 - CSE & Computing Facility Block',
     activeIncidents: 2
   },
   {
@@ -18,9 +18,9 @@ export const INITIAL_SECURITY_OFFICERS: SecurityOfficer[] = [
     badgeNumber: 'CS-892',
     rank: 'Senior Patrol Specialist',
     phone: '+91 98765 89200',
-    email: 'rahul.sharma@campusshield.edu',
+    email: 'rahul.sharma@sdmcet.ac.in',
     status: 'On Patrol',
-    assignedZone: 'Zone 2 - Aryabhata Block & North Gates',
+    assignedZone: 'Zone 2 - Electrical Sciences & Mechanical CAD Wing',
     activeIncidents: 1
   },
   {
@@ -29,20 +29,20 @@ export const INITIAL_SECURITY_OFFICERS: SecurityOfficer[] = [
     badgeNumber: 'CS-108',
     rank: 'Women Safety Squad In-charge',
     phone: '+91 98765 10800',
-    email: 'sunita.deshmukh@campusshield.edu',
+    email: 'sunita.deshmukh@sdmcet.ac.in',
     status: 'Available',
-    assignedZone: 'Zone 3 - Hostel Block & Dining Hall',
+    assignedZone: 'Zone 3 - Sharada & Nethravathi Girls Hostel Complex',
     activeIncidents: 1
   },
   {
     id: 'SEC-104',
     name: 'Dr. Amit Kulkarni',
     badgeNumber: 'MED-104',
-    rank: 'Campus Medical Officer / EMT Lead',
-    phone: '+91 98765 10201',
-    email: 'amit.kulkarni@campusshield.edu',
+    rank: 'SDM Medical Center Liaison / EMT Lead',
+    phone: '+91 836 247 7777',
+    email: 'amit.kulkarni@sdmcet.ac.in',
     status: 'Responding',
-    assignedZone: 'Zone 4 - Campus Health Centre & Dispensary',
+    assignedZone: 'Zone 4 - SDMCET Health Care Center & Dispensary',
     activeIncidents: 1
   },
   {
@@ -51,9 +51,9 @@ export const INITIAL_SECURITY_OFFICERS: SecurityOfficer[] = [
     badgeNumber: 'CS-095',
     rank: 'Patrol Officer',
     phone: '+91 98765 09500',
-    email: 'maya.patel@campusshield.edu',
+    email: 'maya.patel@sdmcet.ac.in',
     status: 'Available',
-    assignedZone: 'Zone 5 - Perimeter Gates & Parking Deck',
+    assignedZone: 'Zone 5 - Main Gate Kalaghatagi Road & Bus Bay',
     activeIncidents: 0
   },
   {
@@ -62,9 +62,9 @@ export const INITIAL_SECURITY_OFFICERS: SecurityOfficer[] = [
     badgeNumber: 'CS-073',
     rank: 'Night Patrol Specialist',
     phone: '+91 98765 07300',
-    email: 'gurpreet.singh@campusshield.edu',
+    email: 'gurpreet.singh@sdmcet.ac.in',
     status: 'Off Duty',
-    assignedZone: 'Zone 6 - South Gate & Sports Pavilion',
+    assignedZone: 'Zone 6 - Boys Hostel Blocks & Sports Ground',
     activeIncidents: 0
   }
 ];
@@ -73,8 +73,9 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'USR-STU-01',
     name: 'Aarav Sharma',
-    email: 'aarav.student@campus.edu.in',
+    email: 'aarav.sharma@sdmcet.ac.in',
     role: 'Student',
+    studentId: '2SD21CS042',
     department: 'Computer Science & Engineering',
     phone: '+91 98765 43210',
     status: 'Active',
@@ -83,10 +84,11 @@ export const INITIAL_USERS: User[] = [
   },
   {
     id: 'USR-STU-02',
-    name: 'Priya Patel',
-    email: 'priya.patel@campus.edu.in',
+    name: 'Priya Kulkarni',
+    email: 'priya.k@sdmcet.ac.in',
     role: 'Student',
-    department: 'Electrical Engineering',
+    studentId: '2SD21EC085',
+    department: 'Electronics & Communication Engineering',
     phone: '+91 98765 67890',
     status: 'Active',
     lastActive: '2026-10-03T11:05:00Z',
@@ -94,10 +96,11 @@ export const INITIAL_USERS: User[] = [
   },
   {
     id: 'USR-STU-03',
-    name: 'Ananya Iyer',
-    email: 'ananya.iyer@campus.edu.in',
+    name: 'Ananya Hegde',
+    email: 'ananya.h@sdmcet.ac.in',
     role: 'Student',
-    department: 'Biotechnology & Biochemical Engg',
+    studentId: '2SD22IS029',
+    department: 'Information Science & Engineering',
     phone: '+91 98765 11990',
     status: 'Active',
     lastActive: '2026-10-03T19:30:00Z',
@@ -106,7 +109,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'USR-SEC-01',
     name: 'Insp. Vikram Singh',
-    email: 'vikram.singh@campusshield.edu',
+    email: 'vikram.singh@sdmcet.ac.in',
     role: 'Security',
     badgeNumber: 'CS-041',
     department: 'Quick Reaction Team',
@@ -118,7 +121,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'USR-SEC-02',
     name: 'Officer Rahul Sharma',
-    email: 'rahul.sharma@campusshield.edu',
+    email: 'rahul.sharma@sdmcet.ac.in',
     role: 'Security',
     badgeNumber: 'CS-892',
     department: 'Campus Patrol Division',
@@ -129,13 +132,13 @@ export const INITIAL_USERS: User[] = [
   },
   {
     id: 'USR-ADM-01',
-    name: 'Prof. Rajesh K. Verma',
-    email: 'admin@campusshield.edu',
+    name: 'Dr. I. Shridhar',
+    email: 'principal@sdmcet.ac.in',
     role: 'Admin',
-    department: 'Office of the Chief Proctor',
-    phone: '+91 (011) 2659-1000',
+    department: 'Office of the Principal, SDMCET',
+    phone: '0836-2447465',
     status: 'Active',
     lastActive: '2026-10-03T20:55:00Z',
-    joinedDate: '2020-07-01'
+    joinedDate: '2019-06-01'
   }
 ];

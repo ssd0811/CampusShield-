@@ -39,7 +39,7 @@ export const UnifiedLoginPage: React.FC = () => {
   );
 
   // Common form fields
-  const [identifier, setIdentifier] = useState('aarav.student@campus.edu.in');
+  const [identifier, setIdentifier] = useState('aarav.sharma@sdmcet.ac.in');
   const [password, setPassword] = useState('Campus@2026');
   const [showPassword, setShowPassword] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);
@@ -62,13 +62,13 @@ export const UnifiedLoginPage: React.FC = () => {
     setErrorMessage(null);
     setSuccessMessage(null);
     if (activeRole === 'student') {
-      setIdentifier('aarav.student@campus.edu.in');
+      setIdentifier('aarav.sharma@sdmcet.ac.in');
       setPassword('Campus@2026');
     } else if (activeRole === 'security') {
       setIdentifier('SEC-8821');
       setPassword('Security@2026');
     } else if (activeRole === 'admin') {
-      setIdentifier('admin@campusshield.edu');
+      setIdentifier('principal@sdmcet.ac.in');
       setPassword('admin123');
     }
   }, [activeRole]);
@@ -409,10 +409,10 @@ export const UnifiedLoginPage: React.FC = () => {
               <span>
                 Autofill Demo:{' '}
                 {activeRole === 'student'
-                  ? 'Aarav Sharma (Student)'
+                  ? 'Aarav Sharma (SDMCET Student)'
                   : activeRole === 'security'
                   ? 'Officer Rahul Sharma (SEC-8821)'
-                  : 'Prof. Rajesh K. Verma (Admin)'}
+                  : 'Dr. I. Shridhar (Principal SDMCET)'}
               </span>
             </button>
           </form>
@@ -513,10 +513,10 @@ export const UnifiedLoginPage: React.FC = () => {
 
             <div className="space-y-2.5 mt-4">
               {[
-                { label: 'Campus Police & Quick Response', phone: '112', ext: '+91 98765 11200', urgent: true },
-                { label: 'Campus Health Centre & Ambulance', phone: '102', ext: '+91 98765 10200' },
-                { label: 'Women Helpline & Anti-Ragging', phone: '1091', ext: 'Toll-Free 1800-180-5522' },
-                { label: 'Tele-MANAS Mental Health Support', phone: '14416', ext: '24/7 National Support' },
+                { label: 'SDMCET Campus Security & Control Room', phone: '0836-2447465', ext: 'Ext. 112 / Security Desk', urgent: true },
+                { label: 'SDM Medical Hospital & Emergency Trauma', phone: '+91 836 247 7777', ext: 'Sattur 24/7 ICU' },
+                { label: 'Karnataka Women Helpline & Anti-Ragging', phone: '1091', ext: 'Toll-Free 1800-180-5522' },
+                { label: 'National Tele-MANAS Student Support', phone: '14416', ext: '24/7 Toll-Free' },
               ].map((c, i) => (
                 <a
                   key={i}

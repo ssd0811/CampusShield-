@@ -266,7 +266,7 @@ export const LandingPage: React.FC = () => {
 
             <div>
               <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800/80 mb-4 text-[11px] text-slate-400">
-                Demo Student: <strong className="text-slate-200">Aarav Sharma</strong> (2024CSB1042)
+                Demo Student: <strong className="text-slate-200">Aarav Sharma</strong> (2SD21CS042 - CSE)
               </div>
               <button
                 onClick={handleEnterStudent}
@@ -370,7 +370,7 @@ export const LandingPage: React.FC = () => {
 
             <div>
               <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800/80 mb-4 text-[11px] text-slate-400">
-                Demo Admin: <strong className="text-slate-200">Prof. Rajesh K. Verma</strong> (Chief Proctor & EOC)
+                Demo Admin: <strong className="text-slate-200">Dr. I. Shridhar</strong> (Principal & EOC Head, SDMCET)
               </div>
               <button
                 onClick={handleEnterAdmin}
@@ -496,10 +496,10 @@ export const LandingPage: React.FC = () => {
 
             <div className="space-y-3 mt-6">
               {[
-                { label: 'Campus Police & Quick Response', phone: '112', ext: '+91 98765 11200', urgent: true },
-                { label: 'Campus Health Centre & Ambulance', phone: '102', ext: '+91 98765 10200' },
-                { label: 'Women Helpline & Anti-Ragging Cell', phone: '1091', ext: 'Toll-Free 1800-180-5522' },
-                { label: 'Tele-MANAS Student Mental Health', phone: '14416', ext: '24/7 National Support' },
+                { label: 'SDMCET Campus Security & Control Desk', phone: '0836-2447465', ext: 'Ext. 112 / Main Office', urgent: true },
+                { label: 'SDM Medical Hospital & 24/7 Trauma Care', phone: '+91 836 247 7777', ext: 'Emergency Sattur' },
+                { label: 'Karnataka Women Helpline & Anti-Ragging', phone: '1091', ext: 'Toll-Free 1800-180-5522' },
+                { label: 'National Tele-MANAS Student Mental Health', phone: '14416', ext: '24/7 Free Helpline' },
               ].map((c, i) => (
                 <a
                   key={i}

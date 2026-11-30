@@ -1,26 +1,27 @@
 import { Student, LoginCredentials, SignupData } from '../types/auth';
 
 const SESSION_KEY = 'campusshield_student_session';
-const PROFILES_KEY = 'campusshield_student_profiles_v4';
+const PROFILES_KEY = 'campusshield_student_profiles_sdmcet_v1';
 
 const DEFAULT_DEMO_STUDENT: Student = {
   id: 'std_aarav_2026',
   fullName: 'Aarav Sharma',
-  studentId: '2024CSB1042',
-  email: 'aarav.student@campus.edu.in',
+  studentId: '2SD21CS042',
+  email: 'aarav.sharma@sdmcet.ac.in',
   phone: '+91 98765 43210',
   department: 'Computer Science & Engineering',
   yearSemester: '3rd Year / 6th Semester',
   avatarUrl: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80',
-  emergencyContactName: 'Dr. Rajesh Sharma (Father)',
+  emergencyContactName: 'Dr. Ramesh Sharma (Father)',
   emergencyContactPhone: '+91 98111 22334',
   bloodGroup: 'B+',
-  dormOrAddress: 'Ganga Hostel, Room 304B',
+  dormOrAddress: 'SDMCET Boys Hostel (Block 1 / Dhavalagiri), Room 304B',
   createdAt: '2026-08-15T09:00:00Z',
 };
 
 // Internal memory for demo auth hashed checks
 const mockCredentialsDb: Record<string, string> = {
+  'aarav.sharma@sdmcet.ac.in': 'Campus@2026',
   'aarav.student@campus.edu.in': 'Campus@2026',
   'alex.student@campus.edu': 'Campus@2026',
 };

@@ -10,10 +10,10 @@ export const SecurityProfile: React.FC = () => {
     department: "Campus Safety & Emergency Operations",
     shift: "Day Watch (08:00 - 18:00)",
     phone: "+91 98765 89200",
-    email: "rahul.sharma@campusshield.ac.in",
-    radioChannel: "Tactical Response 4 (VHF 156.800 MHz)",
+    email: "rahul.sharma@sdmcet.ac.in",
+    radioChannel: "Tactical Response 4 (SDMCET Security VHF)",
     certifications: ["First Aid & CPR Certified", "Disaster Response Triage", "Fire Safety Marshall"],
-    assignedSector: "North Campus & Ramanujan Science Block",
+    assignedSector: "Dhavalagiri Main Campus & Academic Blocks",
   });
 
   const [isOnDuty, setIsOnDuty] = useState(true);

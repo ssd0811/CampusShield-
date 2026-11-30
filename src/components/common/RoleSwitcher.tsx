@@ -44,21 +44,21 @@ export const RoleSwitcher: React.FC = () => {
       badgeNumber: "CS-892",
       role: "Security Officer",
       phone: "+91 98765 89200",
-      unit: "Rapid Response Unit 1",
+      unit: "SDMCET Rapid Response Unit 1",
     };
     localStorage.setItem("campusshield_security_officer", JSON.stringify(officer));
     navigate('/security/dashboard');
   };
 
   const handleSwitchToAdmin = () => {
-    localStorage.setItem('campusshield_admin_user_v4', JSON.stringify({
-      id: 'ADM-001',
-      name: 'Prof. Rajesh K. Verma',
-      email: 'admin@campusshield.edu',
-      role: 'Chief Proctor & EOC Director',
+    localStorage.setItem('campusshield_admin_user_sdmcet_v1', JSON.stringify({
+      id: 'USR-ADM-01',
+      name: 'Dr. I. Shridhar',
+      email: 'principal@sdmcet.ac.in',
+      role: 'Principal & EOC Director',
       badgeNumber: 'ADM-001',
-      department: 'Campus Safety & Emergency Operations',
-      phone: '+91 98765 00001',
+      department: 'Office of the Principal, SDMCET Dharwad',
+      phone: '0836-2447465',
       status: 'Active',
       permissions: ['ALL'],
       lastLogin: new Date().toISOString(),
@@ -111,7 +111,7 @@ export const RoleSwitcher: React.FC = () => {
             </div>
             <div className="text-left flex-1">
               <div className="font-semibold">Student Portal</div>
-              <div className="text-[10px] opacity-75">Aarav Sharma (2024CSB1042)</div>
+              <div className="text-[10px] opacity-75">Aarav Sharma (2SD21CS042 - SDMCET)</div>
             </div>
           </button>
 
@@ -129,7 +129,7 @@ export const RoleSwitcher: React.FC = () => {
             </div>
             <div className="text-left flex-1">
               <div className="font-semibold">Security Officer</div>
-              <div className="text-[10px] opacity-75">Officer Rahul Sharma (CS-892)</div>
+              <div className="text-[10px] opacity-75">Officer Rahul Sharma (SDMCET QRT)</div>
             </div>
           </button>
 
@@ -147,7 +147,7 @@ export const RoleSwitcher: React.FC = () => {
             </div>
             <div className="text-left flex-1">
               <div className="font-semibold">Administrator EOC</div>
-              <div className="text-[10px] opacity-75">Prof. Rajesh K. Verma (Chief Proctor)</div>
+              <div className="text-[10px] opacity-75">Dr. I. Shridhar (Principal SDMCET)</div>
             </div>
           </button>
 

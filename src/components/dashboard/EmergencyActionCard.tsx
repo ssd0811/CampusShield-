@@ -29,18 +29,18 @@ export const EmergencyActionCard: React.FC = () => {
           {/* Quick Helpline Chips */}
           <div className="mt-5 flex flex-wrap items-center gap-2.5">
             <a
-              href="tel:112"
+              href="tel:08362447465"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/90 hover:bg-slate-700/90 border border-slate-700 text-xs font-semibold text-slate-200 transition-colors"
             >
               <PhoneCall className="w-3.5 h-3.5 text-rose-400" />
-              <span>Campus Police (112)</span>
+              <span>SDMCET Control (0836-2447465)</span>
             </a>
             <a
-              href="tel:102"
+              href="tel:08362477777"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800/90 hover:bg-slate-700/90 border border-slate-700 text-xs font-semibold text-slate-200 transition-colors"
             >
               <HeartPulse className="w-3.5 h-3.5 text-red-400" />
-              <span>Health Centre (102)</span>
+              <span>SDM Hospital Sattur</span>
             </a>
             <a
               href="tel:1091"

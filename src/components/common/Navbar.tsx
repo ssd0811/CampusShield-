@@ -285,30 +285,30 @@ export const Navbar: React.FC = () => {
 
               <div className="space-y-3">
                 <a
-                  href="tel:112"
+                  href="tel:08362447465"
                   className="flex items-center justify-between p-3.5 rounded-xl bg-rose-500/15 border border-rose-500/30 hover:bg-rose-500/25 transition-all text-white group"
                 >
                   <div>
                     <p className="font-bold text-rose-400 group-hover:text-rose-300 text-sm">
-                      Campus Police & Quick Response
+                      SDMCET Security & Control Room
                     </p>
-                    <p className="text-xs text-slate-300">Immediate armed & security response</p>
+                    <p className="text-xs text-slate-300">Immediate campus security & dispatch</p>
                   </div>
-                  <span className="font-mono font-bold text-base bg-rose-500 text-white px-3 py-1 rounded-lg">
-                    112
+                  <span className="font-mono font-bold text-xs bg-rose-500 text-white px-2.5 py-1 rounded-lg">
+                    0836-2447465
                   </span>
                 </a>
 
                 <a
-                  href="tel:102"
+                  href="tel:08362477777"
                   className="flex items-center justify-between p-3.5 rounded-xl bg-slate-800/80 border border-slate-700 hover:bg-slate-800 transition-all text-white"
                 >
                   <div>
-                    <p className="font-semibold text-slate-200 text-sm">Campus Health Centre & Ambulance</p>
-                    <p className="text-xs text-slate-400">First aid, ambulance, urgent care</p>
+                    <p className="font-semibold text-slate-200 text-sm">SDM Medical Hospital (Sattur)</p>
+                    <p className="text-xs text-slate-400">24/7 ICU, trauma ambulance, emergency</p>
                   </div>
-                  <span className="font-mono text-xs bg-slate-700 text-slate-200 px-2.5 py-1 rounded-lg">
-                    102
+                  <span className="font-mono text-xs bg-slate-700 text-slate-200 px-2 py-1 rounded-lg">
+                    (0836) 247-7777
                   </span>
                 </a>
 
@@ -321,7 +321,7 @@ export const Navbar: React.FC = () => {
                     <p className="text-xs text-slate-400">24/7 student support & escort</p>
                   </div>
                   <span className="font-mono text-xs bg-slate-700 text-slate-200 px-2.5 py-1 rounded-lg">
-                    1091
+                    1091 / 1800-180-5522
                   </span>
                 </a>
               </div>

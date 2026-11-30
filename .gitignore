@@ -4,3 +4,4 @@ uploads/
 dist/
 dist-ssr/
 *.local
+.vercel

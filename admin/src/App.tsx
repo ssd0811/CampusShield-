@@ -14,7 +14,7 @@ import { NotFoundPage } from './pages/NotFound/NotFoundPage';
 
 export const App: React.FC = () => {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/admin">
       <AuthProvider>
         <ToastProvider>
           <Routes>

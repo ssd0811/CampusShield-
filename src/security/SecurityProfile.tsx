@@ -9,11 +9,11 @@ export const SecurityProfile: React.FC = () => {
     role: "Senior Campus Patrol Specialist",
     department: "Campus Safety & Emergency Operations",
     shift: "Day Watch (08:00 - 18:00)",
-    phone: "+1 (555) 911-0402",
-    email: "rahul.sharma@campusshield.edu",
-    radioChannel: "Tactical Response 4 (462.5625 MHz)",
-    certifications: ["CPR & AED Certified", "Active Shooter Triage", "Hazmat First Responder"],
-    assignedSector: "North Campus & Science Block",
+    phone: "+91 98765 89200",
+    email: "rahul.sharma@campusshield.ac.in",
+    radioChannel: "Tactical Response 4 (VHF 156.800 MHz)",
+    certifications: ["First Aid & CPR Certified", "Disaster Response Triage", "Fire Safety Marshall"],
+    assignedSector: "North Campus & Ramanujan Science Block",
   });
 
   const [isOnDuty, setIsOnDuty] = useState(true);

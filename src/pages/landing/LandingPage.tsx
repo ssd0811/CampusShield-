@@ -266,7 +266,7 @@ export const LandingPage: React.FC = () => {
 
             <div>
               <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800/80 mb-4 text-[11px] text-slate-400">
-                Demo Student: <strong className="text-slate-200">Alex Vance</strong> (CS-2024-8841)
+                Demo Student: <strong className="text-slate-200">Aarav Sharma</strong> (2024CSB1042)
               </div>
               <button
                 onClick={handleEnterStudent}
@@ -370,7 +370,7 @@ export const LandingPage: React.FC = () => {
 
             <div>
               <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800/80 mb-4 text-[11px] text-slate-400">
-                Demo Admin: <strong className="text-slate-200">Sarah Connor</strong> (EOC Dispatcher)
+                Demo Admin: <strong className="text-slate-200">Prof. Rajesh K. Verma</strong> (Chief Proctor & EOC)
               </div>
               <button
                 onClick={handleEnterAdmin}
@@ -496,10 +496,10 @@ export const LandingPage: React.FC = () => {
 
             <div className="space-y-3 mt-6">
               {[
-                { label: 'Campus Police & Security Dispatch', phone: '+1 (555) 911-0400', ext: 'Ext. 911', urgent: true },
-                { label: 'Student Health & Urgent Care', phone: '+1 (555) 911-0112', ext: 'Ext. 112' },
-                { label: 'Chemical Spill & Hazmat Emergency', phone: '+1 (555) 911-0404', ext: 'Ext. 404' },
-                { label: 'Campus Mental Health Crisis Line', phone: '988', ext: 'Toll-Free 24/7' },
+                { label: 'Campus Police & Quick Response', phone: '112', ext: '+91 98765 11200', urgent: true },
+                { label: 'Campus Health Centre & Ambulance', phone: '102', ext: '+91 98765 10200' },
+                { label: 'Women Helpline & Anti-Ragging Cell', phone: '1091', ext: 'Toll-Free 1800-180-5522' },
+                { label: 'Tele-MANAS Student Mental Health', phone: '14416', ext: '24/7 National Support' },
               ].map((c, i) => (
                 <a
                   key={i}

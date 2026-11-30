@@ -39,7 +39,7 @@ export const UnifiedLoginPage: React.FC = () => {
   );
 
   // Common form fields
-  const [identifier, setIdentifier] = useState('alex.student@campus.edu');
+  const [identifier, setIdentifier] = useState('aarav.student@campus.edu.in');
   const [password, setPassword] = useState('Campus@2026');
   const [showPassword, setShowPassword] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);
@@ -62,7 +62,7 @@ export const UnifiedLoginPage: React.FC = () => {
     setErrorMessage(null);
     setSuccessMessage(null);
     if (activeRole === 'student') {
-      setIdentifier('alex.student@campus.edu');
+      setIdentifier('aarav.student@campus.edu.in');
       setPassword('Campus@2026');
     } else if (activeRole === 'security') {
       setIdentifier('SEC-8821');
@@ -409,10 +409,10 @@ export const UnifiedLoginPage: React.FC = () => {
               <span>
                 Autofill Demo:{' '}
                 {activeRole === 'student'
-                  ? 'Alex Vance (Student)'
+                  ? 'Aarav Sharma (Student)'
                   : activeRole === 'security'
-                  ? 'Officer Rahul Sharma (CS-892)'
-                  : 'Sarah Connor (Admin)'}
+                  ? 'Officer Rahul Sharma (SEC-8821)'
+                  : 'Prof. Rajesh K. Verma (Admin)'}
               </span>
             </button>
           </form>
@@ -474,7 +474,7 @@ export const UnifiedLoginPage: React.FC = () => {
                   type="email"
                   value={forgotEmail}
                   onChange={(e) => setForgotEmail(e.target.value)}
-                  placeholder="alex.student@campus.edu"
+                  placeholder="aarav.student@campus.edu.in"
                   required
                   className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-slate-100 text-sm focus:outline-none focus:border-rose-500"
                 />
@@ -513,10 +513,10 @@ export const UnifiedLoginPage: React.FC = () => {
 
             <div className="space-y-2.5 mt-4">
               {[
-                { label: 'Campus Police Dispatch', phone: '+1 (555) 911-0400', ext: 'Ext. 911', urgent: true },
-                { label: 'Student Health & Urgent Care', phone: '+1 (555) 911-0112', ext: 'Ext. 112' },
-                { label: 'Facilities Hazard Team', phone: '+1 (555) 911-0404', ext: 'Ext. 404' },
-                { label: 'Crisis Lifeline', phone: '988', ext: 'Toll-Free 24/7' },
+                { label: 'Campus Police & Quick Response', phone: '112', ext: '+91 98765 11200', urgent: true },
+                { label: 'Campus Health Centre & Ambulance', phone: '102', ext: '+91 98765 10200' },
+                { label: 'Women Helpline & Anti-Ragging', phone: '1091', ext: 'Toll-Free 1800-180-5522' },
+                { label: 'Tele-MANAS Mental Health Support', phone: '14416', ext: '24/7 National Support' },
               ].map((c, i) => (
                 <a
                   key={i}

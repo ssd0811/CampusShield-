@@ -32,8 +32,8 @@ export const RoleSwitcher: React.FC = () => {
 
   const handleSwitchToStudent = () => {
     // Ensure student session exists
-    localStorage.setItem('campusshield_student_session', 'std_alex_2026');
-    sessionStorage.setItem('campusshield_student_session', 'std_alex_2026');
+    localStorage.setItem('campusshield_student_session', 'std_aarav_2026');
+    sessionStorage.setItem('campusshield_student_session', 'std_aarav_2026');
     navigate('/dashboard');
   };
 
@@ -43,7 +43,7 @@ export const RoleSwitcher: React.FC = () => {
       name: "Officer Rahul Sharma",
       badgeNumber: "CS-892",
       role: "Security Officer",
-      phone: "+1 (555) 911-0402",
+      phone: "+91 98765 89200",
       unit: "Rapid Response Unit 1",
     };
     localStorage.setItem("campusshield_security_officer", JSON.stringify(officer));
@@ -51,14 +51,14 @@ export const RoleSwitcher: React.FC = () => {
   };
 
   const handleSwitchToAdmin = () => {
-    localStorage.setItem('campusshield_admin_user', JSON.stringify({
+    localStorage.setItem('campusshield_admin_user_v4', JSON.stringify({
       id: 'ADM-001',
-      name: 'Sarah Connor',
+      name: 'Prof. Rajesh K. Verma',
       email: 'admin@campusshield.edu',
-      role: 'Chief Dispatch Administrator',
+      role: 'Chief Proctor & EOC Director',
       badgeNumber: 'ADM-001',
       department: 'Campus Safety & Emergency Operations',
-      phone: '+1 (555) 911-0001',
+      phone: '+91 98765 00001',
       status: 'Active',
       permissions: ['ALL'],
       lastLogin: new Date().toISOString(),
@@ -111,7 +111,7 @@ export const RoleSwitcher: React.FC = () => {
             </div>
             <div className="text-left flex-1">
               <div className="font-semibold">Student Portal</div>
-              <div className="text-[10px] opacity-75">Alex Vance (CS-2024-8841)</div>
+              <div className="text-[10px] opacity-75">Aarav Sharma (2024CSB1042)</div>
             </div>
           </button>
 
@@ -147,7 +147,7 @@ export const RoleSwitcher: React.FC = () => {
             </div>
             <div className="text-left flex-1">
               <div className="font-semibold">Administrator EOC</div>
-              <div className="text-[10px] opacity-75">Dispatcher Sarah Connor</div>
+              <div className="text-[10px] opacity-75">Prof. Rajesh K. Verma (Chief Proctor)</div>
             </div>
           </button>
 

@@ -26,7 +26,7 @@ export const SecurityLogin: React.FC = () => {
         name: "Officer Rahul Sharma",
         badgeNumber: securityId || "CS-892",
         role: "Security Officer",
-        phone: "+1 (555) 911-0402",
+        phone: "+91 98765 89200",
         unit: "Rapid Response Unit 1",
         rank: "Senior Campus Patrol Specialist",
         department: "Campus Safety & Security",

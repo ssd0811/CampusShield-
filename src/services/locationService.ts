@@ -11,20 +11,22 @@ export interface GeolocationErrorResult {
 }
 
 export const CAMPUS_BUILDINGS = [
-  'Student Union & Dining Hall',
-  'Main Academic Library (Floors 1-4)',
-  'Science & Technology Complex - Block A',
-  'Science & Technology Complex - Block B',
-  'Engineering Quadrangle',
-  'Cedar Residence Hall (North Dorms)',
-  'Pine Residence Hall (South Dorms)',
-  'Campus Health & Urgent Care Center',
-  'Athletics Complex & Gymnasium',
-  'Central Administration Building',
-  'West Campus Parking Garage (Multi-level)',
-  'East Campus Surface Parking',
-  'Performing Arts Center & Auditorium',
-  'Campus Perimeter & Outer Walkways',
+  'Aryabhata Academic Block (Floors 1-5)',
+  'Ramanujan Science & Technology Complex (Block A)',
+  'Ramanujan Science & Technology Complex (Block B)',
+  'Sir M. Visvesvaraya Engineering Quadrangle',
+  'Dr. A.P.J. Abdul Kalam Innovation Centre',
+  'Central Library & Digital Reading Hall',
+  'Ganga Hostel Residence (Boys Wing)',
+  'Kaveri Hostel Residence (Girls Wing)',
+  'Brahmaputra Research Scholars Hostel',
+  'Subhash Chandra Bose Sports Complex & Gymnasium',
+  'Campus Health Centre & 24/7 Dispensary',
+  'Administrative Block & Office of the Chief Proctor',
+  'Rabindranath Tagore Open-Air Auditorium',
+  'Main Campus Gate 1 & Security Checkpost',
+  'North Gate 2 (Metro Feeder Entry)',
+  'Central Canteen Lawn & Student Activity Centre',
 ];
 
 export const locationService = {

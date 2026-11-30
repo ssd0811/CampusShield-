@@ -285,43 +285,43 @@ export const Navbar: React.FC = () => {
 
               <div className="space-y-3">
                 <a
-                  href="tel:911"
+                  href="tel:112"
                   className="flex items-center justify-between p-3.5 rounded-xl bg-rose-500/15 border border-rose-500/30 hover:bg-rose-500/25 transition-all text-white group"
                 >
                   <div>
                     <p className="font-bold text-rose-400 group-hover:text-rose-300 text-sm">
-                      Campus Police & Dispatch
+                      Campus Police & Quick Response
                     </p>
                     <p className="text-xs text-slate-300">Immediate armed & security response</p>
                   </div>
                   <span className="font-mono font-bold text-base bg-rose-500 text-white px-3 py-1 rounded-lg">
-                    Ext: 911
+                    112
                   </span>
                 </a>
 
                 <a
-                  href="tel:5550199"
+                  href="tel:102"
                   className="flex items-center justify-between p-3.5 rounded-xl bg-slate-800/80 border border-slate-700 hover:bg-slate-800 transition-all text-white"
                 >
                   <div>
-                    <p className="font-semibold text-slate-200 text-sm">Campus Medical Clinic</p>
+                    <p className="font-semibold text-slate-200 text-sm">Campus Health Centre & Ambulance</p>
                     <p className="text-xs text-slate-400">First aid, ambulance, urgent care</p>
                   </div>
                   <span className="font-mono text-xs bg-slate-700 text-slate-200 px-2.5 py-1 rounded-lg">
-                    (555) 019-9111
+                    102
                   </span>
                 </a>
 
                 <a
-                  href="tel:5550188"
+                  href="tel:1091"
                   className="flex items-center justify-between p-3.5 rounded-xl bg-slate-800/80 border border-slate-700 hover:bg-slate-800 transition-all text-white"
                 >
                   <div>
-                    <p className="font-semibold text-slate-200 text-sm">Night Escort & SafeWalk</p>
-                    <p className="text-xs text-slate-400">Campus security walking companion</p>
+                    <p className="font-semibold text-slate-200 text-sm">Women Safety & Anti-Ragging Cell</p>
+                    <p className="text-xs text-slate-400">24/7 student support & escort</p>
                   </div>
                   <span className="font-mono text-xs bg-slate-700 text-slate-200 px-2.5 py-1 rounded-lg">
-                    (555) 019-WALK
+                    1091
                   </span>
                 </a>
               </div>

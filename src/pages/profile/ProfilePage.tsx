@@ -31,7 +31,7 @@ export const ProfilePage: React.FC = () => {
     emergencyContactName: student?.emergencyContactName || '',
     emergencyContactPhone: student?.emergencyContactPhone || '',
     bloodGroup: student?.bloodGroup || 'O+',
-    dormOrAddress: student?.dormOrAddress || 'Cedar Residence Hall, Room 402B',
+    dormOrAddress: student?.dormOrAddress || 'Ganga Hostel, Room 304B',
   });
 
   const [isLoading, setIsLoading] = useState<boolean>(false);

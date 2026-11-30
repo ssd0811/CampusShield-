@@ -78,7 +78,7 @@ export interface UnifiedIncident {
   updatedAt: string;
 }
 
-export const UNIFIED_STORAGE_KEY = 'campusshield_unified_incidents';
+export const UNIFIED_STORAGE_KEY = 'campusshield_unified_incidents_v4';
 
 export function normalizeStatusToStudent(status: string): IncidentStatus {
   const s = status.toUpperCase().trim();
@@ -118,7 +118,7 @@ function createStudentTimeline(status: IncidentStatus, createdAt: string, assign
       timestamp: createdAt,
       completed: currentIndex >= 0,
       isCurrent: status === 'REPORTED',
-      notes: 'Initial emergency report submitted via CampusShield app.',
+      notes: 'Initial emergency report submitted via CampusShield App.',
     },
     {
       status: 'RECEIVED',
@@ -126,7 +126,7 @@ function createStudentTimeline(status: IncidentStatus, createdAt: string, assign
       timestamp: currentIndex >= 1 ? createdAt : undefined,
       completed: currentIndex >= 1,
       isCurrent: status === 'RECEIVED',
-      notes: 'Campus Safety Dispatch verified incident priority and location details.',
+      notes: 'Campus Security Control Room verified incident priority and coordinates.',
       actorName: 'Central Dispatch Command',
     },
     {
@@ -135,8 +135,8 @@ function createStudentTimeline(status: IncidentStatus, createdAt: string, assign
       timestamp: currentIndex >= 2 ? createdAt : undefined,
       completed: currentIndex >= 2,
       isCurrent: status === 'ASSIGNED',
-      notes: assignedOfficerName ? `Assigned to ${assignedOfficerName}.` : 'Rapid Response Unit dispatched to location.',
-      actorName: assignedOfficerName || 'Rapid Response Patrol Unit',
+      notes: assignedOfficerName ? `Dispatched to ${assignedOfficerName}.` : 'Quick Reaction Team dispatched to campus location.',
+      actorName: assignedOfficerName || 'Quick Reaction Team (QRT)',
     },
     {
       status: 'IN PROGRESS',
@@ -144,7 +144,7 @@ function createStudentTimeline(status: IncidentStatus, createdAt: string, assign
       timestamp: currentIndex >= 3 ? createdAt : undefined,
       completed: currentIndex >= 3,
       isCurrent: status === 'IN PROGRESS',
-      notes: 'Officers on scene. Safety perimeter established and response in progress.',
+      notes: 'Security personnel on scene. Safety perimeter cordoned off and response active.',
       actorName: assignedOfficerName || 'Patrol Unit',
     },
     {
@@ -153,8 +153,8 @@ function createStudentTimeline(status: IncidentStatus, createdAt: string, assign
       timestamp: currentIndex >= 4 ? createdAt : undefined,
       completed: currentIndex >= 4,
       isCurrent: status === 'RESOLVED',
-      notes: 'Area secured and hazard cleared. All clear confirmed by responders.',
-      actorName: 'Campus Safety Supervisor',
+      notes: 'Hazard neutralized. Site inspected and confirmed safe by campus proctorial board.',
+      actorName: 'Chief Proctor Office',
     },
   ];
 }
@@ -162,40 +162,40 @@ function createStudentTimeline(status: IncidentStatus, createdAt: string, assign
 const INITIAL_UNIFIED_INCIDENTS: UnifiedIncident[] = [
   {
     id: 'CS-2026-0042',
-    title: 'Exposed live wiring in Science Complex staircase B',
+    title: 'Exposed 440V live electrical wiring near Ramanujan Complex staircase B',
     category: 'Electrical Hazard',
     type: 'Fire / Hazard',
-    description: 'Noticed sparking wires dangling from the 2nd floor stairwell junction box near Science Block B. High student foot traffic during class switch.',
+    description: 'Observed high-voltage sparking wires dangling from the 2nd floor staircase junction box near Ramanujan Science Complex (Block B). Heavy student movement during afternoon lab change.',
     priority: 'Critical',
     status: 'IN PROGRESS',
-    studentId: 'std_alex_2026',
-    studentName: 'Alex Vance',
-    studentEmail: 'alex.student@campus.edu',
-    studentPhone: '+1 (555) 234-5678',
+    studentId: 'std_aarav_2026',
+    studentName: 'Aarav Sharma',
+    studentEmail: 'aarav.student@campus.edu.in',
+    studentPhone: '+91 98765 43210',
     reportedBy: {
-      id: 'std_alex_2026',
-      name: 'Alex Vance',
-      email: 'alex.student@campus.edu',
-      phone: '+1 (555) 234-5678',
+      id: 'std_aarav_2026',
+      name: 'Aarav Sharma',
+      email: 'aarav.student@campus.edu.in',
+      phone: '+91 98765 43210',
       role: 'Student',
     },
     location: {
-      building: 'Science & Technology Complex - Block B',
-      buildingOrArea: 'Science & Technology Complex - Block B',
+      building: 'Ramanujan Science & Technology Complex (Block B)',
+      buildingOrArea: 'Ramanujan Science & Technology Complex (Block B)',
       roomOrArea: 'North stairwell between 1st & 2nd floors',
-      landmark: 'North stairwell adjacent to Room 214',
-      landmarkDetails: 'North stairwell between 1st and 2nd floors, adjacent to Room 214',
-      latitude: 37.7749,
-      longitude: -122.4194,
-      coordinates: { lat: 37.7749, lng: -122.4194 },
+      landmark: 'Adjacent to Physics Lab Room B-214',
+      landmarkDetails: 'North stairwell adjacent to Physics Lab Room B-214',
+      latitude: 28.5450,
+      longitude: 77.1926,
+      coordinates: { lat: 28.5450, lng: 77.1926 },
       isAutoDetected: true,
-      accuracy: 8,
+      accuracy: 6,
       detectedAt: '2026-10-02T16:15:00Z',
     },
     evidence: [
       {
         id: 'ev_seed_1',
-        name: 'wiring_hazard.jpg',
+        name: 'electrical_sparking_lab.jpg',
         size: 1420000,
         type: 'image/jpeg',
         previewUrl: 'https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?w=600&auto=format&fit=crop&q=80',
@@ -207,21 +207,21 @@ const INITIAL_UNIFIED_INCIDENTS: UnifiedIncident[] = [
       id: 'SEC-102',
       name: 'Officer Rahul Sharma',
       badgeNumber: 'CS-892',
-      phone: '+1 (555) 911-0402',
-      unit: 'Facilities & Emergency Response Unit',
+      phone: '+91 98765 89200',
+      unit: 'Quick Reaction Team - North Sector',
       assignedAt: '2026-10-02T16:22:00Z',
     },
     assignedSecurity: {
       id: 'SEC-102',
       name: 'Officer Rahul Sharma',
       badgeNumber: 'CS-892',
-      phone: '+1 (555) 911-0402',
+      phone: '+91 98765 89200',
       assignedAt: '2026-10-02T16:22:00Z',
     },
     timeline: createStudentTimeline('IN PROGRESS', '2026-10-02T16:15:00Z', 'Officer Rahul Sharma'),
     notes: [
-      'Dispatched rapidly to prevent accidental contact.',
-      'Electrician on-site with Officer Sharma; breaker isolated.',
+      'Dispatched rapidly to prevent student contact.',
+      'Campus electrical substation crew on site with Officer Sharma; main breaker isolated.',
     ],
     createdAt: '2026-10-02T16:15:00Z',
     reportedAt: '2026-10-02T16:15:00Z',
@@ -229,39 +229,39 @@ const INITIAL_UNIFIED_INCIDENTS: UnifiedIncident[] = [
   },
   {
     id: 'CS-2026-0044',
-    title: 'Fire & Thick Smoke Detected in Chemistry Lab 2',
+    title: 'Chemical smoke detected in Organic Chemistry Lab 2, Aryabhata Block',
     category: 'Fire',
     type: 'Fire / Hazard',
-    description: 'Chemical reaction overflow created thick black smoke in Organic Lab 2. Fire alarm sounding, laboratory evacuated.',
+    description: 'Excess exothermic reaction during organic synthesis lab generated dense fumes in Lab 204. Fire alarm activated, lab evacuated safely.',
     priority: 'Critical',
     status: 'REPORTED',
-    studentId: 'std_alex_2026',
-    studentName: 'Alex Vance',
-    studentEmail: 'alex.student@campus.edu',
-    studentPhone: '+1 (555) 234-5678',
+    studentId: 'std_aarav_2026',
+    studentName: 'Aarav Sharma',
+    studentEmail: 'aarav.student@campus.edu.in',
+    studentPhone: '+91 98765 43210',
     reportedBy: {
-      id: 'std_alex_2026',
-      name: 'Alex Vance',
-      email: 'alex.student@campus.edu',
-      phone: '+1 (555) 234-5678',
+      id: 'std_aarav_2026',
+      name: 'Aarav Sharma',
+      email: 'aarav.student@campus.edu.in',
+      phone: '+91 98765 43210',
       role: 'Student',
     },
     location: {
-      building: 'Main Science Block',
-      buildingOrArea: 'Main Science Block',
-      roomOrArea: 'Laboratory 2 (West Wing)',
-      landmark: 'Next to Chemical Storage Locker',
-      landmarkDetails: 'West Wing Chemistry Wing Room 204',
-      latitude: 37.7751,
-      longitude: -122.4189,
-      coordinates: { lat: 37.7751, lng: -122.4189 },
+      building: 'Aryabhata Academic Block',
+      buildingOrArea: 'Aryabhata Academic Block',
+      roomOrArea: 'Organic Chemistry Lab 204 (West Wing)',
+      landmark: 'Opposite Central Analytical Facility',
+      landmarkDetails: 'West Wing Chemistry Floor, Room 204',
+      latitude: 28.5458,
+      longitude: 77.1918,
+      coordinates: { lat: 28.5458, lng: 77.1918 },
       isAutoDetected: true,
-      accuracy: 6,
+      accuracy: 5,
     },
     evidence: [
       {
         id: 'ev_chem_smoke',
-        name: 'smoke_lab.jpg',
+        name: 'smoke_lab_fumes.jpg',
         size: 1820000,
         type: 'image/jpeg',
         previewUrl: 'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=600&auto=format&fit=crop&q=80',
@@ -270,65 +270,65 @@ const INITIAL_UNIFIED_INCIDENTS: UnifiedIncident[] = [
     ],
     imageUrl: 'https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=600&auto=format&fit=crop&q=80',
     timeline: createStudentTimeline('REPORTED', '2026-10-03T09:12:00Z'),
-    notes: ['Automated sprinkler check in progress.'],
+    notes: ['Exhaust fume scrubbers initiated by lab attendant.'],
     createdAt: '2026-10-03T09:12:00Z',
     reportedAt: '2026-10-03T09:12:00Z',
     updatedAt: '2026-10-03T09:12:00Z',
   },
   {
     id: 'CS-2026-0038',
-    title: 'Student faintness / heat exhaustion near Gym Track',
+    title: 'Heat exhaustion and collapse during athletics practice at Bose Sports Complex',
     category: 'Medical Emergency',
     type: 'Medical Emergency',
-    description: 'A student collapsed during afternoon sports practice on the west running track. Administered water; requested campus nurse dispatch.',
+    description: 'Student experienced dehydration and heat exhaustion on the 400m running track bleachers. First aid ORS administered, campus dispensary ambulance dispatched.',
     priority: 'High',
     status: 'RESOLVED',
-    studentId: 'std_alex_2026',
-    studentName: 'Alex Vance',
-    studentEmail: 'alex.student@campus.edu',
-    studentPhone: '+1 (555) 234-5678',
+    studentId: 'std_aarav_2026',
+    studentName: 'Aarav Sharma',
+    studentEmail: 'aarav.student@campus.edu.in',
+    studentPhone: '+91 98765 43210',
     reportedBy: {
-      id: 'std_alex_2026',
-      name: 'Alex Vance',
-      email: 'alex.student@campus.edu',
-      phone: '+1 (555) 234-5678',
+      id: 'std_aarav_2026',
+      name: 'Aarav Sharma',
+      email: 'aarav.student@campus.edu.in',
+      phone: '+91 98765 43210',
       role: 'Student',
     },
     location: {
-      building: 'Athletics Complex & Gymnasium',
-      buildingOrArea: 'Athletics Complex & Gymnasium',
-      roomOrArea: 'West running track bleachers',
-      landmark: 'West running track bleachers, shaded section',
+      building: 'Subhash Chandra Bose Sports Complex',
+      buildingOrArea: 'Subhash Chandra Bose Sports Complex',
+      roomOrArea: 'Athletic Track - West Bleachers',
+      landmark: 'West pavilion shaded seating',
       landmarkDetails: 'West running track bleachers, shaded section',
-      latitude: 37.7758,
-      longitude: -122.4182,
-      coordinates: { lat: 37.7758, lng: -122.4182 },
+      latitude: 28.5465,
+      longitude: 77.1942,
+      coordinates: { lat: 28.5465, lng: 77.1942 },
       isAutoDetected: true,
-      accuracy: 12,
+      accuracy: 10,
     },
     evidence: [],
     assignedTo: {
       id: 'SEC-104',
-      name: 'Paramedic Sarah Jenkins',
-      unit: 'Campus Health Rapid Response',
-      phone: '+1 (555) 911-0112',
+      name: 'Dr. Amit Kulkarni (Medical Officer)',
+      unit: 'Campus Health Rapid Response Ambulance',
+      phone: '+91 98765 10201',
       badgeNumber: 'MED-104',
       assignedAt: '2026-09-29T14:24:00Z',
     },
     assignedSecurity: {
       id: 'SEC-104',
-      name: 'Paramedic Sarah Jenkins',
+      name: 'Dr. Amit Kulkarni (Medical Officer)',
       badgeNumber: 'MED-104',
-      phone: '+1 (555) 911-0112',
+      phone: '+91 98765 10201',
       assignedAt: '2026-09-29T14:24:00Z',
     },
     resolutionDetails: {
       resolvedAt: '2026-09-29T15:10:00Z',
-      resolvedBy: 'Campus Health Team',
-      resolutionNotes: 'Patient treated for dehydration, vitals stable, escorted safely to Campus Health Center.',
+      resolvedBy: 'Dr. Amit Kulkarni',
+      resolutionNotes: 'Patient treated with IV fluids and vitals stabilized. Escorted safely to Health Centre ward for rest.',
     },
     resolvedAt: '2026-09-29T15:10:00Z',
-    timeline: createStudentTimeline('RESOLVED', '2026-09-29T14:20:00Z', 'Paramedic Sarah Jenkins'),
+    timeline: createStudentTimeline('RESOLVED', '2026-09-29T14:20:00Z', 'Dr. Amit Kulkarni'),
     notes: ['Hydration fluids given. Vitals returned to normal.'],
     createdAt: '2026-09-29T14:20:00Z',
     reportedAt: '2026-09-29T14:20:00Z',
@@ -336,38 +336,38 @@ const INITIAL_UNIFIED_INCIDENTS: UnifiedIncident[] = [
   },
   {
     id: 'CS-2026-0029',
-    title: 'Water pipe leak flooding basement corridor',
+    title: 'Main overhead water pipe rupture in Ganga Hostel ground floor corridor',
     category: 'Infrastructure Problem',
     type: 'Facility & Utility',
-    description: 'High pressure water leak from ceiling line in Cedar Hall basement laundry corridor. Standing water accumulating quickly.',
+    description: 'High pressure pipeline burst in the ground floor corridor between Ganga and Yamuna Hostel wings. Water logging near laundry room.',
     priority: 'Medium',
     status: 'RESOLVED',
-    studentId: 'std_alex_2026',
-    studentName: 'Alex Vance',
-    studentEmail: 'alex.student@campus.edu',
-    studentPhone: '+1 (555) 234-5678',
+    studentId: 'std_aarav_2026',
+    studentName: 'Aarav Sharma',
+    studentEmail: 'aarav.student@campus.edu.in',
+    studentPhone: '+91 98765 43210',
     reportedBy: {
-      id: 'std_alex_2026',
-      name: 'Alex Vance',
-      email: 'alex.student@campus.edu',
-      phone: '+1 (555) 234-5678',
+      id: 'std_aarav_2026',
+      name: 'Aarav Sharma',
+      email: 'aarav.student@campus.edu.in',
+      phone: '+91 98765 43210',
       role: 'Student',
     },
     location: {
-      building: 'Cedar Residence Hall (North Dorms)',
-      buildingOrArea: 'Cedar Residence Hall (North Dorms)',
-      roomOrArea: 'Basement corridor next to Laundry Room B',
-      landmark: 'Basement level next to Laundry Room B',
-      landmarkDetails: 'Basement level next to Laundry Room B',
-      latitude: 37.7765,
-      longitude: -122.417,
-      coordinates: { lat: 37.7765, lng: -122.417 },
+      building: 'Ganga Hostel Residence (Boys Wing)',
+      buildingOrArea: 'Ganga Hostel Residence (Boys Wing)',
+      roomOrArea: 'Ground Floor Corridor near Laundry',
+      landmark: 'Near Common Room B',
+      landmarkDetails: 'Ground Floor Corridor near Laundry Room B',
+      latitude: 28.5472,
+      longitude: 77.1935,
+      coordinates: { lat: 28.5472, lng: 77.1935 },
       isAutoDetected: false,
     },
     evidence: [
       {
         id: 'ev_seed_2',
-        name: 'water_pipe_leak.jpg',
+        name: 'pipeline_burst_hostel.jpg',
         size: 980000,
         type: 'image/jpeg',
         previewUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&auto=format&fit=crop&q=80',
@@ -377,50 +377,51 @@ const INITIAL_UNIFIED_INCIDENTS: UnifiedIncident[] = [
     imageUrl: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&auto=format&fit=crop&q=80',
     assignedTo: {
       id: 'FAC-404',
-      name: 'James Martinez',
-      unit: 'Facilities Maintenance Dispatch',
+      name: 'Ramesh Kumar (Estate Office)',
+      unit: 'Campus Engineering & Plumbing Division',
       badgeNumber: 'FAC-404',
+      phone: '+91 98765 40400',
     },
     resolutionDetails: {
       resolvedAt: '2026-09-25T13:30:00Z',
-      resolvedBy: 'Facilities Plumbing Team',
-      resolutionNotes: 'Main valve isolated, ruptured coupling replaced, wet-vac extraction completed.',
+      resolvedBy: 'Estate Plumbing Squad',
+      resolutionNotes: 'Main supply valve 3 isolated and cracked CPVC pipe section replaced. Floor dried and sanitized.',
     },
     resolvedAt: '2026-09-25T13:30:00Z',
-    timeline: createStudentTimeline('RESOLVED', '2026-09-25T11:00:00Z', 'James Martinez'),
-    notes: ['Facilities plumber shut shutoff valve 4B at 11:22 AM.'],
+    timeline: createStudentTimeline('RESOLVED', '2026-09-25T11:00:00Z', 'Ramesh Kumar'),
+    notes: ['Plumbing supervisor isolated riser 2B at 11:25 AM.'],
     createdAt: '2026-09-25T11:00:00Z',
     reportedAt: '2026-09-25T11:00:00Z',
     updatedAt: '2026-09-25T13:30:00Z',
   },
   {
     id: 'CS-2026-0045',
-    title: 'Suspicious individual loitering by Main Gate Entrance',
+    title: 'Unauthorized vehicle entry attempt at Main Campus Gate 1',
     category: 'Security Issue',
     type: 'Security Threat',
-    description: 'Unauthorized person attempting to access student turnstiles without badge credentials.',
+    description: 'Unregistered commercial vehicle attempted to bypass barrier boom without student/faculty security decal. Intercepted by perimeter security.',
     priority: 'Medium',
     status: 'IN PROGRESS',
-    studentId: 'std_demo_2',
+    studentId: 'std_priya_2026',
     studentName: 'Priya Patel',
-    studentEmail: 'priya.patel@campus.edu',
-    studentPhone: '+1 (555) 789-0123',
+    studentEmail: 'priya.patel@campus.edu.in',
+    studentPhone: '+91 98765 67890',
     reportedBy: {
-      id: 'std_demo_2',
+      id: 'std_priya_2026',
       name: 'Priya Patel',
-      email: 'priya.patel@campus.edu',
-      phone: '+1 (555) 789-0123',
+      email: 'priya.patel@campus.edu.in',
+      phone: '+91 98765 67890',
       role: 'Student',
     },
     location: {
-      building: 'Campus Perimeter',
-      buildingOrArea: 'Campus Perimeter',
-      roomOrArea: 'Main Gate • North Turnstile',
-      landmark: 'Visitor Checkpoint Station',
-      landmarkDetails: 'Visitor Checkpoint Station',
-      latitude: 37.7745,
-      longitude: -122.421,
-      coordinates: { lat: 37.7745, lng: -122.421 },
+      building: 'Main Campus Gate 1 & Security Checkpost',
+      buildingOrArea: 'Main Campus Gate 1 & Security Checkpost',
+      roomOrArea: 'Outer Barrier Boom & Visitor Lane',
+      landmark: 'Opposite Metro Feeder Gate',
+      landmarkDetails: 'Main Checkpost visitor entry lane',
+      latitude: 28.5432,
+      longitude: 77.1905,
+      coordinates: { lat: 28.5432, lng: 77.1905 },
       isAutoDetected: true,
     },
     evidence: [],
@@ -428,22 +429,59 @@ const INITIAL_UNIFIED_INCIDENTS: UnifiedIncident[] = [
       id: 'SEC-102',
       name: 'Officer Rahul Sharma',
       badgeNumber: 'CS-892',
-      phone: '+1 (555) 911-0402',
-      unit: 'Campus Guard Post 1',
+      phone: '+91 98765 89200',
+      unit: 'Main Gate QRT Patrol',
       assignedAt: '2026-10-03T11:15:00Z',
     },
     assignedSecurity: {
       id: 'SEC-102',
       name: 'Officer Rahul Sharma',
       badgeNumber: 'CS-892',
-      phone: '+1 (555) 911-0402',
+      phone: '+91 98765 89200',
       assignedAt: '2026-10-03T11:15:00Z',
     },
     timeline: createStudentTimeline('IN PROGRESS', '2026-10-03T11:05:00Z', 'Officer Rahul Sharma'),
-    notes: ['Gate guard intercepted individual; verifying visitor pass.'],
+    notes: ['Gate guard detained vehicle driver; verifying security credentials with Chief Proctor office.'],
     createdAt: '2026-10-03T11:05:00Z',
     reportedAt: '2026-10-03T11:05:00Z',
     updatedAt: '2026-10-03T11:20:00Z',
+  },
+  {
+    id: 'CS-2026-0046',
+    title: 'Streetlight power failure on Girls Hostel walkway to Central Library',
+    category: 'Safety Concern',
+    type: 'Security Threat',
+    description: 'Pathway lighting between Kaveri Hostel and Central Library has tripped. Section is dark; Women Safety Patrol van requested for escort.',
+    priority: 'High',
+    status: 'REPORTED',
+    studentId: 'std_ananya_2026',
+    studentName: 'Ananya Iyer',
+    studentEmail: 'ananya.iyer@campus.edu.in',
+    studentPhone: '+91 98765 11990',
+    reportedBy: {
+      id: 'std_ananya_2026',
+      name: 'Ananya Iyer',
+      email: 'ananya.iyer@campus.edu.in',
+      phone: '+91 98765 11990',
+      role: 'Student',
+    },
+    location: {
+      building: 'Kaveri Hostel to Central Library Walkway',
+      buildingOrArea: 'Kaveri Hostel to Central Library Walkway',
+      roomOrArea: 'Shaded pedestrian lane',
+      landmark: 'Near Tagore Amphitheatre lawn',
+      landmarkDetails: 'Pedestrian pathway between Kaveri Hostel and Central Library',
+      latitude: 28.5448,
+      longitude: 77.1930,
+      coordinates: { lat: 28.5448, lng: 77.1930 },
+      isAutoDetected: true,
+    },
+    evidence: [],
+    timeline: createStudentTimeline('REPORTED', '2026-10-03T19:30:00Z'),
+    notes: ['Women Safety Patrol Van 2 alerted to patrol the walkway.'],
+    createdAt: '2026-10-03T19:30:00Z',
+    reportedAt: '2026-10-03T19:30:00Z',
+    updatedAt: '2026-10-03T19:30:00Z',
   },
 ];
 
@@ -457,7 +495,6 @@ function notifyListeners() {
       console.error('Error notifying listener:', e);
     }
   });
-  // Dispatch custom window event so multi-instance hooks catch it
   window.dispatchEvent(new Event('campusshield_data_updated'));
 }
 
@@ -473,6 +510,10 @@ export const unifiedStore = {
     try {
       const raw = localStorage.getItem(UNIFIED_STORAGE_KEY);
       if (!raw) {
+        // Clean up any older versions
+        localStorage.removeItem('campusshield_unified_incidents');
+        localStorage.removeItem('campusshield_unified_incidents_v2');
+        localStorage.removeItem('campusshield_unified_incidents_v3');
         localStorage.setItem(UNIFIED_STORAGE_KEY, JSON.stringify(INITIAL_UNIFIED_INCIDENTS));
         return INITIAL_UNIFIED_INCIDENTS;
       }
@@ -498,7 +539,6 @@ export const unifiedStore = {
 
   getStudentIncidents(studentId: string): StudentIncident[] {
     const all = this.getAll();
-    // Return all if reviewing as demo, or filter by student
     const studentItems = all.filter((i) => !studentId || i.studentId === studentId);
     return studentItems.map(toStudentIncident);
   },
@@ -515,7 +555,6 @@ export const unifiedStore = {
     const nowIso = new Date().toISOString();
 
     const timeline = createStudentTimeline('REPORTED', nowIso);
-
     const firstImage = dto.evidence.length > 0 ? dto.evidence[0].previewUrl : undefined;
 
     const newIncident: UnifiedIncident = {
@@ -540,7 +579,7 @@ export const unifiedStore = {
       location: {
         building: dto.location.buildingOrArea,
         buildingOrArea: dto.location.buildingOrArea,
-        roomOrArea: dto.location.landmarkDetails || 'General Area',
+        roomOrArea: dto.location.landmarkDetails || 'General Campus Area',
         landmark: dto.location.landmarkDetails,
         landmarkDetails: dto.location.landmarkDetails,
         latitude: dto.location.latitude,
@@ -603,7 +642,7 @@ export const unifiedStore = {
         name: officer.name,
         badgeNumber: officer.badgeNumber,
         phone: officer.phone,
-        unit: 'Campus Safety Rapid Patrol',
+        unit: 'Campus Safety Quick Reaction Team',
         assignedAt: nowIso,
       },
       assignedSecurity: {
@@ -644,7 +683,7 @@ export const unifiedStore = {
           completed: true,
           isCurrent: true,
           timestamp: nowIso,
-          notes: resolutionNote || event.notes || `Status advanced to ${status}`,
+          notes: resolutionNote || event.notes || `Status updated to ${status}`,
           actorName: actorName || event.actorName,
         };
       }
@@ -661,7 +700,7 @@ export const unifiedStore = {
       resolvedAt: status === 'RESOLVED' ? nowIso : cur.resolvedAt,
       resolutionDetails: status === 'RESOLVED' ? {
         resolvedAt: nowIso,
-        resolvedBy: actorName || 'Security Operations Center',
+        resolvedBy: actorName || 'Campus Proctorial Office',
         resolutionNotes: resolutionNote || 'All clear verified by responders.',
       } : cur.resolutionDetails,
       timeline: updatedTimeline,
@@ -694,6 +733,9 @@ export const unifiedStore = {
   },
 
   resetDefaults(): void {
+    localStorage.removeItem('campusshield_unified_incidents');
+    localStorage.removeItem('campusshield_unified_incidents_v2');
+    localStorage.removeItem('campusshield_unified_incidents_v3');
     localStorage.setItem(UNIFIED_STORAGE_KEY, JSON.stringify(INITIAL_UNIFIED_INCIDENTS));
     notifyListeners();
   },
@@ -702,7 +744,7 @@ export const unifiedStore = {
 function mapCategoryToAdminType(category: string): any {
   if (category.includes('Fire') || category.includes('Electrical')) return 'Fire / Hazard';
   if (category.includes('Medical')) return 'Medical Emergency';
-  if (category.includes('Security')) return 'Security Threat';
+  if (category.includes('Security') || category.includes('Safety')) return 'Security Threat';
   if (category.includes('Infrastructure') || category.includes('Water')) return 'Facility & Utility';
   return 'Suspicious Activity';
 }
@@ -734,7 +776,7 @@ export function toStudentIncident(u: UnifiedIncident): StudentIncident {
     assignedTo: u.assignedTo
       ? {
           name: u.assignedTo.name,
-          unit: u.assignedTo.unit || 'Campus Safety Response Unit',
+          unit: u.assignedTo.unit || 'Campus Quick Reaction Team',
           phone: u.assignedTo.phone,
           badgeNumber: u.assignedTo.badgeNumber,
           assignedAt: u.assignedTo.assignedAt,

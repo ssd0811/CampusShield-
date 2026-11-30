@@ -30,6 +30,10 @@ export interface SignupData {
   password: string;
   confirmPassword: string;
   termsAccepted: boolean;
+  dormOrAddress?: string;
+  emergencyContactName?: string;
+  emergencyContactPhone?: string;
+  bloodGroup?: string;
 }
 
 export interface AuthState {

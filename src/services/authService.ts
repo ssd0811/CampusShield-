@@ -1,29 +1,27 @@
 import { Student, LoginCredentials, SignupData } from '../types/auth';
 
 const SESSION_KEY = 'campusshield_student_session';
-const PROFILES_KEY = 'campusshield_student_profiles_sdmcet_v1';
+const PROFILES_KEY = 'campusshield_student_profiles_sdmcet_clean_v1';
 
 const DEFAULT_DEMO_STUDENT: Student = {
-  id: 'std_aarav_2026',
-  fullName: 'Aarav Sharma',
-  studentId: '2SD21CS042',
-  email: 'aarav.sharma@sdmcet.ac.in',
-  phone: '+91 98765 43210',
+  id: 'std_sdmcet_student',
+  fullName: 'SDMCET Student',
+  studentId: '2SD21CS001',
+  email: 'student@sdmcet.ac.in',
+  phone: '0836-2447465',
   department: 'Computer Science & Engineering',
   yearSemester: '3rd Year / 6th Semester',
-  avatarUrl: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80',
-  emergencyContactName: 'Dr. Ramesh Sharma (Father)',
-  emergencyContactPhone: '+91 98111 22334',
-  bloodGroup: 'B+',
-  dormOrAddress: 'SDMCET Boys Hostel (Block 1 / Dhavalagiri), Room 304B',
-  createdAt: '2026-08-15T09:00:00Z',
+  avatarUrl: '',
+  emergencyContactName: 'SDMCET Campus Control Room',
+  emergencyContactPhone: '0836-2447465',
+  bloodGroup: '',
+  dormOrAddress: 'SDMCET Campus, Dhavalagiri, Dharwad - 580002',
+  createdAt: new Date().toISOString(),
 };
 
-// Internal memory for demo auth hashed checks
+// Internal memory for auth checks
 const mockCredentialsDb: Record<string, string> = {
-  'aarav.sharma@sdmcet.ac.in': 'Campus@2026',
-  'aarav.student@campus.edu.in': 'Campus@2026',
-  'alex.student@campus.edu': 'Campus@2026',
+  'student@sdmcet.ac.in': 'Campus@2026',
 };
 
 function getStoredProfiles(): Record<string, Student> {
@@ -78,7 +76,7 @@ export const authService = {
 
     if (
       email === DEFAULT_DEMO_STUDENT.email.toLowerCase() ||
-      email === 'alex.student@campus.edu'
+      email === 'student@sdmcet.ac.in'
     ) {
       sessionStorage.setItem(SESSION_KEY, DEFAULT_DEMO_STUDENT.id);
       if (credentials.rememberMe) {

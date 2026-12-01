@@ -17,7 +17,7 @@ import {
 } from 'lucide-react';
 
 export const LoginPage: React.FC = () => {
-  const [email, setEmail] = useState('admin@campusshield.edu');
+  const [email, setEmail] = useState('principal@sdmcet.ac.in');
   const [password, setPassword] = useState('admin123');
   const [showPassword, setShowPassword] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);

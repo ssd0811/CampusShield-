@@ -183,7 +183,7 @@ export const AddUserModal: React.FC<AddUserModalProps> = ({
           <div className="sm:col-span-2">
             <Input
               label="Contact Phone Number (Optional)"
-              placeholder="+1 (555) 000-0000"
+              placeholder="+91 0836-2447465"
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               leftIcon={<Phone className="w-4 h-4" />}

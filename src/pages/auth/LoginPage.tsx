@@ -60,7 +60,7 @@ export const LoginPage: React.FC = () => {
   };
 
   const handleFillDemo = () => {
-    setEmail('alex.student@campus.edu');
+    setEmail('student@sdmcet.ac.in');
     setPassword('Campus@2026');
     setErrorMessage(null);
   };
@@ -112,7 +112,7 @@ export const LoginPage: React.FC = () => {
             className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-xs text-slate-300 hover:text-white hover:border-slate-700 transition-colors shadow-sm"
           >
             <Sparkles className="w-3.5 h-3.5 text-rose-400" />
-            <span>Use Demo Student Account (Alex Vance)</span>
+            <span>Use SDMCET Student Account (student@sdmcet.ac.in)</span>
           </button>
         </div>
 

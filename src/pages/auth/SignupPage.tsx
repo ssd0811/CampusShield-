@@ -160,7 +160,7 @@ export const SignupPage: React.FC = () => {
                     required
                     value={formData.fullName}
                     onChange={handleInputChange}
-                    placeholder="e.g. Alex Vance"
+                    placeholder="Enter your full name"
                     className="w-full pl-9 pr-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs sm:text-sm focus:border-rose-500 outline-none"
                   />
                 </div>
@@ -235,7 +235,7 @@ export const SignupPage: React.FC = () => {
                     required
                     value={formData.phone}
                     onChange={handleInputChange}
-                    placeholder="+1 (555) 234-5678"
+                    placeholder="+91 98765 43210"
                     className="w-full pl-9 pr-3 py-2 rounded-xl bg-slate-950 border border-slate-800 text-white text-xs sm:text-sm focus:border-rose-500 outline-none"
                   />
                 </div>

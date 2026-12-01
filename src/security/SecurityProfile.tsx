@@ -4,16 +4,16 @@ import "./SecurityProfile.css";
 
 export const SecurityProfile: React.FC = () => {
   const [officer, setOfficer] = useState({
-    name: "Officer Rahul Sharma",
-    badgeNumber: "CS-892",
-    role: "Senior Campus Patrol Specialist",
-    department: "Campus Safety & Emergency Operations",
-    shift: "Day Watch (08:00 - 18:00)",
-    phone: "+91 98765 89200",
-    email: "rahul.sharma@sdmcet.ac.in",
-    radioChannel: "Tactical Response 4 (SDMCET Security VHF)",
-    certifications: ["First Aid & CPR Certified", "Disaster Response Triage", "Fire Safety Marshall"],
-    assignedSector: "Dhavalagiri Main Campus & Academic Blocks",
+    name: "SDMCET Campus Security Control Room",
+    badgeNumber: "SEC-SDMCET",
+    role: "Campus Security Desk",
+    department: "SDMCET Dharwad Campus Safety & Security",
+    shift: "24/7 Campus Surveillance & Patrol",
+    phone: "0836-2447465",
+    email: "security@sdmcet.ac.in",
+    radioChannel: "SDMCET Security Control Channel",
+    certifications: ["Campus Emergency Response", "First Aid & Fire Safety", "3-Tier Hostel Security"],
+    assignedSector: "Dhavalagiri Main Campus, SDMCET Dharwad",
   });
 
   const [isOnDuty, setIsOnDuty] = useState(true);

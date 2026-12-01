@@ -32,19 +32,19 @@ export const RoleSwitcher: React.FC = () => {
 
   const handleSwitchToStudent = () => {
     // Ensure student session exists
-    localStorage.setItem('campusshield_student_session', 'std_aarav_2026');
-    sessionStorage.setItem('campusshield_student_session', 'std_aarav_2026');
+    localStorage.setItem('campusshield_student_session', 'std_sdmcet_student');
+    sessionStorage.setItem('campusshield_student_session', 'std_sdmcet_student');
     navigate('/dashboard');
   };
 
   const handleSwitchToSecurity = () => {
     const officer = {
-      id: "SEC-102",
-      name: "Officer Rahul Sharma",
-      badgeNumber: "CS-892",
-      role: "Security Officer",
-      phone: "+91 98765 89200",
-      unit: "SDMCET Rapid Response Unit 1",
+      id: "SEC-SDMCET-01",
+      name: "SDMCET Security Control Room",
+      badgeNumber: "SEC-SDMCET",
+      role: "Campus Security Desk",
+      phone: "0836-2447465",
+      unit: "SDMCET Dhavalagiri Security",
     };
     localStorage.setItem("campusshield_security_officer", JSON.stringify(officer));
     navigate('/security/dashboard');
@@ -111,7 +111,7 @@ export const RoleSwitcher: React.FC = () => {
             </div>
             <div className="text-left flex-1">
               <div className="font-semibold">Student Portal</div>
-              <div className="text-[10px] opacity-75">Aarav Sharma (2SD21CS042 - SDMCET)</div>
+              <div className="text-[10px] opacity-75">SDMCET Student (student@sdmcet.ac.in)</div>
             </div>
           </button>
 
@@ -129,7 +129,7 @@ export const RoleSwitcher: React.FC = () => {
             </div>
             <div className="text-left flex-1">
               <div className="font-semibold">Security Officer</div>
-              <div className="text-[10px] opacity-75">Officer Rahul Sharma (SDMCET QRT)</div>
+              <div className="text-[10px] opacity-75">SDMCET Security Control (0836-2447465)</div>
             </div>
           </button>
 

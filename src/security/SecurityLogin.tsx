@@ -4,7 +4,7 @@ import "./SecurityLogin.css";
 
 export const SecurityLogin: React.FC = () => {
   const navigate = useNavigate();
-  const [securityId, setSecurityId] = useState("SEC-8821");
+  const [securityId, setSecurityId] = useState("SEC-SDMCET");
   const [password, setPassword] = useState("Security@2026");
   const [showPassword, setShowPassword] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);
@@ -22,16 +22,16 @@ export const SecurityLogin: React.FC = () => {
     setTimeout(() => {
       // Save authenticated officer in storage
       const officer = {
-        id: "SEC-102",
-        name: "Officer Rahul Sharma",
-        badgeNumber: securityId || "CS-892",
-        role: "Security Officer",
-        phone: "+91 98765 89200",
-        unit: "Rapid Response Unit 1",
-        rank: "Senior Campus Patrol Specialist",
-        department: "Campus Safety & Security",
-        shift: "Day Watch (08:00 - 18:00)",
-        avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+        id: "SEC-SDMCET-01",
+        name: "SDMCET Security Control Room",
+        badgeNumber: securityId || "SEC-SDMCET",
+        role: "Campus Security Desk",
+        phone: "0836-2447465",
+        unit: "SDMCET Dhavalagiri Security",
+        rank: "Campus Security Control",
+        department: "SDMCET Campus Safety & Security",
+        shift: "24/7 Campus Control",
+        avatar: "",
         onDuty: true,
       };
 

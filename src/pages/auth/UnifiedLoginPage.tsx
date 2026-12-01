@@ -39,7 +39,7 @@ export const UnifiedLoginPage: React.FC = () => {
   );
 
   // Common form fields
-  const [identifier, setIdentifier] = useState('aarav.sharma@sdmcet.ac.in');
+  const [identifier, setIdentifier] = useState('student@sdmcet.ac.in');
   const [password, setPassword] = useState('Campus@2026');
   const [showPassword, setShowPassword] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);
@@ -62,10 +62,10 @@ export const UnifiedLoginPage: React.FC = () => {
     setErrorMessage(null);
     setSuccessMessage(null);
     if (activeRole === 'student') {
-      setIdentifier('aarav.sharma@sdmcet.ac.in');
+      setIdentifier('student@sdmcet.ac.in');
       setPassword('Campus@2026');
     } else if (activeRole === 'security') {
-      setIdentifier('SEC-8821');
+      setIdentifier('SEC-SDMCET');
       setPassword('Security@2026');
     } else if (activeRole === 'admin') {
       setIdentifier('principal@sdmcet.ac.in');
@@ -103,12 +103,12 @@ export const UnifiedLoginPage: React.FC = () => {
       } else if (activeRole === 'security') {
         // Authenticate officer
         const officer = {
-          id: 'SEC-102',
-          name: 'Officer Rahul Sharma',
-          badgeNumber: identifier.trim() || 'CS-892',
-          role: 'Security Officer',
-          phone: '+1 (555) 911-0402',
-          unit: 'Rapid Response Unit 1',
+          id: 'SEC-SDMCET-01',
+          name: 'SDMCET Security Control Room',
+          badgeNumber: identifier.trim() || 'SEC-SDMCET',
+          role: 'Campus Security Desk',
+          phone: '0836-2447465',
+          unit: 'SDMCET Dhavalagiri Security',
           onDuty: true,
         };
         localStorage.setItem('campusshield_security_officer', JSON.stringify(officer));
@@ -138,13 +138,13 @@ export const UnifiedLoginPage: React.FC = () => {
   const handleAutofill = () => {
     setErrorMessage(null);
     if (activeRole === 'student') {
-      setIdentifier('alex.student@campus.edu');
+      setIdentifier('student@sdmcet.ac.in');
       setPassword('Campus@2026');
     } else if (activeRole === 'security') {
-      setIdentifier('SEC-8821');
+      setIdentifier('SEC-SDMCET');
       setPassword('Security@2026');
     } else if (activeRole === 'admin') {
-      setIdentifier('admin@campusshield.edu');
+      setIdentifier('principal@sdmcet.ac.in');
       setPassword('admin123');
     }
   };
@@ -311,7 +311,7 @@ export const UnifiedLoginPage: React.FC = () => {
                   onChange={(e) => setIdentifier(e.target.value)}
                   placeholder={
                     activeRole === 'student'
-                      ? 'e.g. alex.student@campus.edu'
+                      ? 'e.g. student@sdmcet.ac.in'
                       : activeRole === 'security'
                       ? 'e.g. SEC-8821'
                       : 'e.g. admin@campusshield.edu'
@@ -399,7 +399,7 @@ export const UnifiedLoginPage: React.FC = () => {
               )}
             </button>
 
-            {/* 1-Click Autofill Demo Button */}
+            {/* 1-Click Autofill Button */}
             <button
               type="button"
               onClick={handleAutofill}
@@ -407,12 +407,12 @@ export const UnifiedLoginPage: React.FC = () => {
             >
               <Sparkles className="w-3.5 h-3.5 text-amber-400" />
               <span>
-                Autofill Demo:{' '}
+                Autofill SDMCET Access:{' '}
                 {activeRole === 'student'
-                  ? 'Aarav Sharma (SDMCET Student)'
+                  ? 'SDMCET Student (student@sdmcet.ac.in)'
                   : activeRole === 'security'
-                  ? 'Officer Rahul Sharma (SEC-8821)'
-                  : 'Dr. I. Shridhar (Principal SDMCET)'}
+                  ? 'SDMCET Security Control (SEC-SDMCET)'
+                  : 'Dr. I. Shridhar (Principal, SDMCET)'}
               </span>
             </button>
           </form>
@@ -474,7 +474,7 @@ export const UnifiedLoginPage: React.FC = () => {
                   type="email"
                   value={forgotEmail}
                   onChange={(e) => setForgotEmail(e.target.value)}
-                  placeholder="aarav.student@campus.edu.in"
+                  placeholder="student@sdmcet.ac.in"
                   required
                   className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-slate-100 text-sm focus:outline-none focus:border-rose-500"
                 />

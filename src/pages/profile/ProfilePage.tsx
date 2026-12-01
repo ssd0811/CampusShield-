@@ -31,7 +31,7 @@ export const ProfilePage: React.FC = () => {
     emergencyContactName: student?.emergencyContactName || '',
     emergencyContactPhone: student?.emergencyContactPhone || '',
     bloodGroup: student?.bloodGroup || 'O+',
-    dormOrAddress: student?.dormOrAddress || 'SDMCET Boys Hostel (Block 1 / Dhavalagiri), Room 304B',
+    dormOrAddress: student?.dormOrAddress || 'SDMCET Campus, Dhavalagiri, Dharwad - 580002',
   });
 
   const [isLoading, setIsLoading] = useState<boolean>(false);
@@ -433,7 +433,7 @@ export const ProfilePage: React.FC = () => {
                   disabled={!isEditing}
                   value={formData.emergencyContactPhone}
                   onChange={handleInputChange}
-                  placeholder="+1 (555) 987-6543"
+                  placeholder="+91 0836-2447465"
                   className="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-slate-800 disabled:opacity-60 text-white text-sm outline-none focus:border-rose-500"
                 />
               </div>

@@ -2,7 +2,7 @@ import { Incident, IncidentPriority, IncidentStatus, IncidentTimelineEvent } fro
 import { INITIAL_INCIDENTS } from '../data/mockIncidents';
 import { storage } from './storage';
 
-const STORAGE_KEY = 'campusshield_incidents';
+const STORAGE_KEY = 'campusshield_incidents_sdmcet_clean_v1';
 
 export const incidentService = {
   getIncidents: async (): Promise<Incident[]> => {

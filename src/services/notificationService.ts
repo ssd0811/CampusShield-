@@ -1,67 +1,14 @@
 import { StudentNotification } from '../types/notification';
 
-const NOTIFICATIONS_KEY = 'campusshield_notifications_store';
+const NOTIFICATIONS_KEY = 'campusshield_notifications_sdmcet_clean_v1';
 
-const SEED_NOTIFICATIONS: StudentNotification[] = [
-  {
-    id: 'notif_1',
-    studentId: 'std_alex_2026',
-    incidentId: 'CS-2026-0042',
-    title: 'Incident In Progress',
-    message: 'Facilities & Emergency Response Unit (Officer Marcus) is actively resolving the electrical hazard at Science Complex Block B.',
-    type: 'incident_in_progress',
-    read: false,
-    createdAt: '2026-10-02T16:30:00Z',
-    actionUrl: '/incidents/CS-2026-0042',
-  },
-  {
-    id: 'notif_2',
-    studentId: 'std_alex_2026',
-    incidentId: 'CS-2026-0042',
-    title: 'Incident Assigned',
-    message: 'Your report CS-2026-0042 has been assigned to Rapid Response Unit 3.',
-    type: 'incident_assigned',
-    read: false,
-    createdAt: '2026-10-02T16:22:00Z',
-    actionUrl: '/incidents/CS-2026-0042',
-  },
-  {
-    id: 'notif_3',
-    studentId: 'std_alex_2026',
-    incidentId: 'CS-2026-0042',
-    title: 'Report Received',
-    message: 'Your emergency report regarding exposed live wiring has been received and verified by Campus Dispatch.',
-    type: 'incident_received',
-    read: true,
-    createdAt: '2026-10-02T16:16:00Z',
-    actionUrl: '/incidents/CS-2026-0042',
-  },
-  {
-    id: 'notif_4',
-    studentId: 'std_alex_2026',
-    incidentId: 'CS-2026-0038',
-    title: 'Incident Resolved',
-    message: 'Your incident CS-2026-0038 (Medical Emergency at Athletics Complex) has been marked as resolved.',
-    type: 'incident_resolved',
-    read: true,
-    createdAt: '2026-09-29T15:10:00Z',
-    actionUrl: '/incidents/CS-2026-0038',
-  },
-  {
-    id: 'notif_5',
-    studentId: 'std_alex_2026',
-    title: 'Campus Weather Advisory',
-    message: 'High wind warnings reported for West Quad. High-voltage exterior pathways have safety escorts available tonight.',
-    type: 'campus_alert',
-    read: true,
-    createdAt: '2026-09-28T09:00:00Z',
-  },
-];
+const SEED_NOTIFICATIONS: StudentNotification[] = [];
 
 function getStoredNotifications(): StudentNotification[] {
   try {
     const raw = localStorage.getItem(NOTIFICATIONS_KEY);
     if (!raw) {
+      localStorage.removeItem('campusshield_notifications_store');
       localStorage.setItem(NOTIFICATIONS_KEY, JSON.stringify(SEED_NOTIFICATIONS));
       return SEED_NOTIFICATIONS;
     }

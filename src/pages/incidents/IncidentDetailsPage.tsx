@@ -273,10 +273,10 @@ export const IncidentDetailsPage: React.FC = () => {
               If the situation escalates or immediate assistance is required, call Campus Police Dispatch directly.
             </p>
             <a
-              href="tel:911"
+              href="tel:08362447465"
               className="inline-flex items-center justify-center w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-rose-400 font-bold font-mono transition-colors"
             >
-              Emergency Dispatch (Ext 911)
+              SDMCET Security Control (0836-2447465)
             </a>
           </div>
         </div>

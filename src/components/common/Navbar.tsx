@@ -165,7 +165,7 @@ export const Navbar: React.FC = () => {
                   />
                   <div className="hidden xl:block text-left text-xs leading-tight">
                     <p className="font-semibold text-slate-200 truncate max-w-[120px]">
-                      {student?.fullName || 'Alex Vance'}
+                      {student?.fullName || 'SDMCET Student'}
                     </p>
                     <p className="text-slate-400 text-[10px] font-mono">
                       {student?.studentId || 'CS-2024-8841'}

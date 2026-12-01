@@ -8,7 +8,7 @@ export const SecurityDashboard: React.FC = () => {
   const navigate = useNavigate();
   const [incidents, setIncidents] = useState<UnifiedIncident[]>([]);
   const [isOnDuty, setIsOnDuty] = useState(true);
-  const [officerName, setOfficerName] = useState("Rahul Sharma");
+  const [officerName, setOfficerName] = useState("SDMCET Security Control");
   const [badgeNumber, setBadgeNumber] = useState("CS-892");
 
   useEffect(() => {

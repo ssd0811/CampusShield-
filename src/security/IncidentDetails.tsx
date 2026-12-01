@@ -43,7 +43,7 @@ export const IncidentDetails: React.FC = () => {
     );
   }
 
-  const officerName = "Officer Rahul Sharma";
+  const officerName = "SDMCET Security Control Room";
   const badgeNumber = "CS-892";
 
   const showNotification = (msg: string) => {
@@ -60,7 +60,7 @@ export const IncidentDetails: React.FC = () => {
           id: "SEC-102",
           name: officerName,
           badgeNumber: badgeNumber,
-          phone: "+1 (555) 911-0402",
+          phone: "0836-2447465",
         },
         "Officer Sharma acknowledged dispatch and is en route to scene."
       );

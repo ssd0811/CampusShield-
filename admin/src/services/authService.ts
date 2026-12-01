@@ -1,17 +1,17 @@
 import { AdminUser } from '../types/auth';
 import { storage } from './storage';
 
-const AUTH_USER_KEY = 'campusshield_admin_user';
+const AUTH_USER_KEY = 'campusshield_admin_user_sdmcet_v1';
 
 export const DEFAULT_ADMIN: AdminUser = {
   id: 'USR-ADM-01',
-  name: 'Chief Sarah Connor',
-  email: 'admin@campusshield.edu',
+  name: 'Dr. I. Shridhar',
+  email: 'principal@sdmcet.ac.in',
   role: 'SuperAdmin',
   badgeId: 'ADM-001',
-  title: 'Director of Campus Emergency Operations',
-  department: 'Emergency & Safety Command',
-  avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80'
+  title: 'Principal & Chief Executive, SDMCET Dharwad',
+  department: 'Office of the Principal & SDMCET Campus Safety Board',
+  avatar: ''
 };
 
 export const authService = {
@@ -22,10 +22,11 @@ export const authService = {
   login: async (email: string, password: string, rememberMe = true): Promise<AdminUser> => {
     await new Promise((resolve) => setTimeout(resolve, 600));
 
-    // Allow default admin credentials or any campus admin format
+    // Allow official SDMCET admin credentials
     if (
-      (email.toLowerCase() === 'admin@campusshield.edu' && password === 'admin123') ||
-      (email.includes('@campusshield.edu') && password.length >= 6)
+      (email.toLowerCase() === 'principal@sdmcet.ac.in' && password === 'admin123') ||
+      (email.toLowerCase() === 'admin@sdmcet.ac.in' && password === 'admin123') ||
+      (email.includes('@sdmcet.ac.in') && password.length >= 6)
     ) {
       const user: AdminUser = {
         ...DEFAULT_ADMIN,
@@ -39,7 +40,7 @@ export const authService = {
       return user;
     }
 
-    throw new Error('Invalid email or password. Use admin@campusshield.edu / admin123');
+    throw new Error('Invalid email or password. Use principal@sdmcet.ac.in / admin123');
   },
 
   logout: (): void => {

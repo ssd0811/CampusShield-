@@ -2,8 +2,8 @@ import { User, SecurityOfficer } from '../types/user';
 import { INITIAL_USERS, INITIAL_SECURITY_OFFICERS } from '../data/mockUsers';
 import { storage } from './storage';
 
-const USERS_STORAGE_KEY = 'campusshield_users';
-const OFFICERS_STORAGE_KEY = 'campusshield_officers';
+const USERS_STORAGE_KEY = 'campusshield_users_sdmcet_clean_v1';
+const OFFICERS_STORAGE_KEY = 'campusshield_officers_sdmcet_clean_v1';
 
 export const userService = {
   getUsers: async (): Promise<User[]> => {

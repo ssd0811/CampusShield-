@@ -2,7 +2,7 @@ import { NotificationItem } from '../types/notification';
 import { INITIAL_NOTIFICATIONS } from '../data/mockNotifications';
 import { storage } from './storage';
 
-const NOTIFICATIONS_STORAGE_KEY = 'campusshield_notifications';
+const NOTIFICATIONS_STORAGE_KEY = 'campusshield_admin_notifications_sdmcet_clean_v1';
 
 export const notificationService = {
   getNotifications: async (): Promise<NotificationItem[]> => {

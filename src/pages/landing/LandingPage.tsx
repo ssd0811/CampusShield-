@@ -36,19 +36,19 @@ export const LandingPage: React.FC = () => {
   const resolvedIncidents = incidents.filter((i) => i.status === 'RESOLVED').length;
 
   const handleEnterStudent = () => {
-    localStorage.setItem('campusshield_student_session', 'std_alex_2026');
-    sessionStorage.setItem('campusshield_student_session', 'std_alex_2026');
+    localStorage.setItem('campusshield_student_session', 'std_sdmcet_student');
+    sessionStorage.setItem('campusshield_student_session', 'std_sdmcet_student');
     navigate('/dashboard');
   };
 
   const handleEnterSecurity = () => {
     const officer = {
-      id: 'SEC-102',
-      name: 'Officer Rahul Sharma',
-      badgeNumber: 'CS-892',
-      role: 'Security Officer',
-      phone: '+1 (555) 911-0402',
-      unit: 'Rapid Response Unit 1',
+      id: 'SEC-SDMCET-01',
+      name: 'SDMCET Security Control Room',
+      badgeNumber: 'SEC-SDMCET',
+      role: 'Campus Security Desk',
+      phone: '0836-2447465',
+      unit: 'SDMCET Dhavalagiri Security',
     };
     localStorage.setItem('campusshield_security_officer', JSON.stringify(officer));
     navigate('/security/dashboard');
@@ -266,7 +266,7 @@ export const LandingPage: React.FC = () => {
 
             <div>
               <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800/80 mb-4 text-[11px] text-slate-400">
-                Demo Student: <strong className="text-slate-200">Aarav Sharma</strong> (2SD21CS042 - CSE)
+                Portal Access: <strong className="text-slate-200">SDMCET Student</strong> (student@sdmcet.ac.in)
               </div>
               <button
                 onClick={handleEnterStudent}
@@ -318,7 +318,7 @@ export const LandingPage: React.FC = () => {
 
             <div>
               <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800/80 mb-4 text-[11px] text-slate-400">
-                Demo Officer: <strong className="text-slate-200">Rahul Sharma</strong> (Badge #CS-892)
+                Security Desk: <strong className="text-slate-200">SDMCET Security Control</strong> (0836-2447465)
               </div>
               <button
                 onClick={handleEnterSecurity}
@@ -370,7 +370,7 @@ export const LandingPage: React.FC = () => {
 
             <div>
               <div className="p-3 rounded-xl bg-slate-950/60 border border-slate-800/80 mb-4 text-[11px] text-slate-400">
-                Demo Admin: <strong className="text-slate-200">Dr. I. Shridhar</strong> (Principal & EOC Head, SDMCET)
+                Principal & EOC: <strong className="text-slate-200">Dr. I. Shridhar</strong> (SDMCET Dharwad)
               </div>
               <button
                 onClick={handleEnterAdmin}
